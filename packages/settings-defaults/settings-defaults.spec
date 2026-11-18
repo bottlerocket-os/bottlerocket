@@ -145,6 +145,16 @@ Conflicts: %{_cross_os}settings-defaults(any)
 %description aws-mantle-next-64k-nvidia
 %{summary}.
 
+%package aws-mantle-next-nvidia
+Summary: Settings defaults for the aws-mantle-next-nvidia variant
+Requires: %{_cross_os}variant(aws-mantle-next-nvidia)
+Provides: %{_cross_os}settings-defaults(any)
+Provides: %{_cross_os}settings-defaults(aws-mantle-next-nvidia)
+Conflicts: %{_cross_os}settings-defaults(any)
+
+%description aws-mantle-next-nvidia
+%{summary}.
+
 %package aws-k8s-1.32
 Summary: Settings defaults for the aws-k8s 1.32 variants
 Requires: (%{shrink:
@@ -440,6 +450,7 @@ for defaults in \
   aws-mantle-1 \
   aws-mantle-1-nvidia \
   aws-mantle-next-64k-nvidia \
+  aws-mantle-next-nvidia \
   aws-k8s-1.32 \
   aws-k8s-1.32-nvidia \
   aws-k8s-1.32-nvidia-fips \
@@ -491,6 +502,7 @@ for defaults in \
   aws-mantle-1 \
   aws-mantle-1-nvidia \
   aws-mantle-next-64k-nvidia \
+  aws-mantle-next-nvidia \
   aws-k8s-1.32 \
   aws-k8s-1.32-nvidia \
   aws-k8s-1.32-nvidia-fips \
@@ -565,6 +577,10 @@ done
 %files aws-mantle-next-64k-nvidia
 %{_cross_defaultsdir}/aws-mantle-next-64k-nvidia.toml
 %{_cross_tmpfilesdir}/storewolf-defaults-aws-mantle-next-64k-nvidia.conf
+
+%files aws-mantle-next-nvidia
+%{_cross_defaultsdir}/aws-mantle-next-nvidia.toml
+%{_cross_tmpfilesdir}/storewolf-defaults-aws-mantle-next-nvidia.conf
 
 %files aws-k8s-1.32
 %{_cross_defaultsdir}/aws-k8s-1.32.toml
