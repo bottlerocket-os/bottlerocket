@@ -1,3 +1,14 @@
+# v1.71.0 (2026-12-03)
+
+## OS Changes
+
+* Update `bottlerocket-kernel-kit` from 9.8.0 to 9.8.2 [CHANGELOG](https://github.com/bottlerocket-os/bottlerocket-kernel-kit/blob/develop/CHANGELOG.md#v982-2026-12-03) ([commits](https://github.com/bottlerocket-os/bottlerocket-kernel-kit/compare/v9.8.0...v9.8.2)) ([#5021])
+* Update `bottlerocket-core-kit` from 18.1.0 to 18.1.1 [CHANGELOG](https://github.com/bottlerocket-os/bottlerocket-core-kit/blob/develop/CHANGELOG.md#v1811-2026-12-02) ([commits](https://github.com/bottlerocket-os/bottlerocket-core-kit/compare/v18.1.0...v18.1.1)) ([#5021])
+* Remove `aws-k8s-1.31` variants ([#4997])
+
+[#4997]: https://github.com/bottlerocket-os/bottlerocket/pull/4997
+[#5021]: https://github.com/bottlerocket-os/bottlerocket/pull/5021
+
 # v1.70.0 (2026-11-16)
 
 ## OS Changes
