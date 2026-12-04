@@ -1,5 +1,5 @@
 schema-version = 2
-release-version = "1.70.0"
+release-version = "1.71.0"
 project-vendor = "Bottlerocket"
 
 [vendor.bottlerocket]
@@ -12,10 +12,10 @@ vendor = "bottlerocket"
 
 [[kit]]
 name = "bottlerocket-kernel-kit"
-version = "9.8.0"
+version = "9.8.2"
 vendor = "bottlerocket"
 
 [[kit]]
 name = "bottlerocket-core-kit"
-version = "18.1.0"
+version = "18.1.1"
 vendor = "bottlerocket"
