@@ -1,5 +1,8 @@
 # v1.71.0 (2026-12-03)
 
+## Security Fixes
+* Update kernel-6.1 and kernel-6.12 to mitigate CVE-2026-99362 ([bottlerocket-kernel-kit#641])
+
 ## OS Changes
 
 * Update `bottlerocket-kernel-kit` from 9.8.0 to 9.8.2 [CHANGELOG](https://github.com/bottlerocket-os/bottlerocket-kernel-kit/blob/develop/CHANGELOG.md#v982-2026-12-03) ([commits](https://github.com/bottlerocket-os/bottlerocket-kernel-kit/compare/v9.8.0...v9.8.2)) ([#5021])
@@ -8,6 +11,7 @@
 
 [#4997]: https://github.com/bottlerocket-os/bottlerocket/pull/4997
 [#5021]: https://github.com/bottlerocket-os/bottlerocket/pull/5021
+[bottlerocket-kernel-kit#641]: https://github.com/bottlerocket-os/bottlerocket-kernel-kit/pull/641
 
 # v1.70.0 (2026-11-16)
 
