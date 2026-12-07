@@ -1,0 +1,35 @@
+# Only included by variants which install release-swap.
+[settings.kubernetes]
+kubelet-protected-memory = "128Mi"
+
+[settings.container-runtime]
+protected-memory = "128Mi"
+
+[metadata.settings.kubernetes.kubelet-protected-memory]
+affected-services = ["protected-memory"]
+
+[metadata.settings.container-runtime.protected-memory]
+affected-services = ["protected-memory"]
+
+[services.protected-memory]
+configuration-files = [
+    "runtime-protected-memory-conf",
+    "kubelet-protected-memory-conf",
+    "containerd-protected-memory-conf",
+]
+restart-commands = []
+
+[configuration-files.runtime-protected-memory-conf]
+path = "/etc/systemd/system/runtime.slice.d/10-protected-memory.conf"
+template-path = "/usr/share/templates/runtime-protected-memory-conf"
+mode = "0644"
+
+[configuration-files.kubelet-protected-memory-conf]
+path = "/etc/systemd/system/kubelet.service.d/10-protected-memory.conf"
+template-path = "/usr/share/templates/kubelet-protected-memory-conf"
+mode = "0644"
+
+[configuration-files.containerd-protected-memory-conf]
+path = "/etc/systemd/system/containerd.service.d/10-protected-memory.conf"
+template-path = "/usr/share/templates/containerd-protected-memory-conf"
+mode = "0644"
