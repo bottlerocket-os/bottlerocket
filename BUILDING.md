@@ -26,7 +26,7 @@ Ensure the following OS packages are installed:
 ##### Ubuntu
 
 ```shell
-apt install build-essential openssl libssl-dev pkg-config liblz4-tool
+apt install build-essential openssl libssl-dev pkg-config lz4
 ```
 
 ##### Fedora
