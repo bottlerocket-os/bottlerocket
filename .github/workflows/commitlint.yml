@@ -13,11 +13,11 @@ jobs:
     if: github.repository == 'bottlerocket-os/bottlerocket'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 7.0.1
         with:
           fetch-depth: 0
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # 7.2.0
       - name: Install commitlint
         run: npm install @commitlint/cli @commitlint/types
       - name: Lint commits in PR
