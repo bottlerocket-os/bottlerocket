@@ -1,3 +1,13 @@
+# Unreleased
+
+## OS Changes
+* Add a migration that converts NTP server objects back to a list of addresses on downgrade ([#4969])
+
+## Documentation Changes
+* Document the NTP server objects, shared options and downgrade behavior ([#4969])
+
+[#4969]: https://github.com/bottlerocket-os/bottlerocket/pull/4969
+
 # v1.71.0 (2026-12-03)
 
 ## Security Fixes
