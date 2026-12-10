@@ -10,10 +10,10 @@ digest = "DENc5RV1L1wweo7i+VvDzj7Z6UvbMLHbFZpqyBbELUY="
 
 [[kit]]
 name = "bottlerocket-kernel-kit"
-version = "9.8.2"
+version = "9.8.4"
 vendor = "bottlerocket"
-source = "public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.2"
-digest = "3htUAlkGOxhB4VAFXQnVNqmk1QxmgslaS3vY1qQcJ1k="
+source = "public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.8.4"
+digest = "c2qkm/u3U9wYrMuNbS11wSUrkyg+v+cGFXgM8a5Cq60="
 
 [[kit]]
 name = "bottlerocket-core-kit"
