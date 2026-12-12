@@ -8,9 +8,9 @@ BUILDSYS_ROOT_DIR = "${CARGO_MAKE_WORKING_DIRECTORY}"
 # For binary installation, this should be a released version (prefixed with a v,
 # for example v0.1.0). For the git sourcecode installation method, this can be
 # any git rev, e.g. a tag, sha, or branch name.
-TWOLITER_VERSION = "v0.27.0"
-TWOLITER_SHA256_AARCH64 = "4050bc3e3c49501574dded889ab55e1d6efc971a2a10a6b1df208bb3ec88232c"
-TWOLITER_SHA256_X86_64 = "3c0571467304fe0dd9d7a1d0855437cb071103e80a7e9695c57c63f4da772d73"
+TWOLITER_VERSION = "v0.28.0"
+TWOLITER_SHA256_AARCH64 = "0c142a88eb88d99dc965d62ba76bc88c7764b505f3a15d664f4e9c438da7b75a"
+TWOLITER_SHA256_X86_64 = "884030e77df9115ea56cc7c041deefd24bb3855a0ec0aa60b7363e0ff0b88ad2"
 
 # For binary installation, this is the GitHub repository that has binary release artifacts attached
 # to it, for example https://github.com/bottlerocket-os/twoliter. For git sourcecode installation,
