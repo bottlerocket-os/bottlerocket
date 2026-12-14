@@ -34,6 +34,10 @@ template-path = "/usr/share/templates/containerd-config-toml_basic"
 [metadata.settings.container-runtime]
 affected-services = ["containerd"]
 
+# Empty so this key doesn't restart containerd; swap variants override it.
+[metadata.settings.container-runtime.protected-memory]
+affected-services = []
+
 # Host-container runtime
 
 [services.host-containerd]

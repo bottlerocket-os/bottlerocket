@@ -494,5 +494,7 @@ version = "1.71.0"
     "migrate_v1.69.0_kernel-zram-size.lz4"
 ]
 "(1.69.0, 1.70.0)" = []
-"(1.70.0, 1.71.0)" = []
+"(1.70.0, 1.71.0)" = [
+    "migrate_v1.71.0_protected-memory-settings.lz4"
+]
 

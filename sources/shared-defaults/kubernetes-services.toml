@@ -78,3 +78,7 @@ affected-services = ["static-pods"]
 
 [metadata.settings.aws.profile]
 affected-services = ["kubernetes"]
+
+# Empty so this key doesn't inherit the kubernetes service restart; swap variants override it.
+[metadata.settings.kubernetes.kubelet-protected-memory]
+affected-services = []
