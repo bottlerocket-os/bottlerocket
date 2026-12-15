@@ -8,21 +8,17 @@ updates:
       interval: "weekly"
     labels:
       - "area/dependencies"
+    commit-message:
+      prefix: "github"
 
   # We maintain updates for most dependencies. This disables updates other than
   # security ones.
   - package-ecosystem: "cargo"
-    directory: "/"
+    directory: "/sources"
     schedule:
       interval: "daily"
     labels:
       - "area/dependencies"
     open-pull-requests-limit: 0
-
-  - package-ecosystem: "gomod"
-    directory: "/"
-    schedule:
-      interval: "daily"
-    labels:
-      - "area/dependencies"
-    open-pull-requests-limit: 0
+    commit-message:
+      prefix: "sources"
