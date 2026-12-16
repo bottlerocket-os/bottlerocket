@@ -329,6 +329,34 @@ Conflicts: %{_cross_os}settings-defaults(any)
 %description aws-k8s-1.37-nvidia
 %{summary}.
 
+%package aws-k8s-1.38
+Summary: Settings defaults for the aws-k8s 1.38 variants
+Requires: (%{shrink:
+           %{_cross_os}variant(aws-k8s-1.38)      or
+           %{_cross_os}variant(aws-k8s-1.38-fips)
+           %{nil}})
+Provides: %{_cross_os}settings-defaults(any)
+Provides: %{_cross_os}settings-defaults(aws-k8s-1.38)
+Provides: %{_cross_os}settings-defaults(aws-k8s-1.38-fips)
+Conflicts: %{_cross_os}settings-defaults(any)
+
+%description aws-k8s-1.38
+%{summary}.
+
+%package aws-k8s-1.38-nvidia
+Summary: Settings defaults for the aws-k8s 1.38 nvidia variants
+Requires: (%{shrink:
+           %{_cross_os}variant(aws-k8s-1.38-nvidia)      or
+           %{_cross_os}variant(aws-k8s-1.38-nvidia-fips)
+           %{nil}})
+Provides: %{_cross_os}settings-defaults(any)
+Provides: %{_cross_os}settings-defaults(aws-k8s-1.38-nvidia)
+Provides: %{_cross_os}settings-defaults(aws-k8s-1.38-nvidia-fips)
+Conflicts: %{_cross_os}settings-defaults(any)
+
+%description aws-k8s-1.38-nvidia
+%{summary}.
+
 %package metal-dev
 Summary: Settings defaults for the metal-dev variant
 Requires: %{_cross_os}variant(metal-dev)
@@ -433,6 +461,20 @@ Conflicts: %{_cross_os}settings-defaults(any)
 %description vmware-k8s-1.37
 %{summary}.
 
+%package vmware-k8s-1.38
+Summary: Settings defaults for the vmware-k8s 1.38 variants
+Requires: (%{shrink:
+           %{_cross_os}variant(vmware-k8s-1.38)      or
+           %{_cross_os}variant(vmware-k8s-1.38-fips)
+           %{nil}})
+Provides: %{_cross_os}settings-defaults(any)
+Provides: %{_cross_os}settings-defaults(vmware-k8s-1.38)
+Provides: %{_cross_os}settings-defaults(vmware-k8s-1.38-fips)
+Conflicts: %{_cross_os}settings-defaults(any)
+
+%description vmware-k8s-1.38
+%{summary}.
+
 %prep
 %setup -T -c
 %cargo_prep
@@ -464,6 +506,8 @@ for defaults in \
   aws-k8s-1.36-nvidia \
   aws-k8s-1.37 \
   aws-k8s-1.37-nvidia \
+  aws-k8s-1.38 \
+  aws-k8s-1.38-nvidia \
   metal-dev \
   vmware-dev \
   vmware-k8s-1.32 \
@@ -472,6 +516,7 @@ for defaults in \
   vmware-k8s-1.35 \
   vmware-k8s-1.36 \
   vmware-k8s-1.37 \
+  vmware-k8s-1.38 \
   ;
 do
   projects+=( "-p" "settings-defaults-$(echo "${defaults}" | sed -e 's,\.,_,g')" )
@@ -516,6 +561,8 @@ for defaults in \
   aws-k8s-1.36-nvidia \
   aws-k8s-1.37 \
   aws-k8s-1.37-nvidia \
+  aws-k8s-1.38 \
+  aws-k8s-1.38-nvidia \
   metal-dev \
   vmware-dev \
   vmware-k8s-1.32 \
@@ -524,6 +571,7 @@ for defaults in \
   vmware-k8s-1.35 \
   vmware-k8s-1.36 \
   vmware-k8s-1.37 \
+  vmware-k8s-1.38 \
   ;
 do
   crate="$(echo "${defaults}" | sed -e 's,\.,_,g')"
@@ -634,6 +682,14 @@ done
 %{_cross_defaultsdir}/aws-k8s-1.37-nvidia.toml
 %{_cross_tmpfilesdir}/storewolf-defaults-aws-k8s-1.37-nvidia.conf
 
+%files aws-k8s-1.38
+%{_cross_defaultsdir}/aws-k8s-1.38.toml
+%{_cross_tmpfilesdir}/storewolf-defaults-aws-k8s-1.38.conf
+
+%files aws-k8s-1.38-nvidia
+%{_cross_defaultsdir}/aws-k8s-1.38-nvidia.toml
+%{_cross_tmpfilesdir}/storewolf-defaults-aws-k8s-1.38-nvidia.conf
+
 %files metal-dev
 %{_cross_defaultsdir}/metal-dev.toml
 %{_cross_tmpfilesdir}/storewolf-defaults-metal-dev.conf
@@ -665,3 +721,7 @@ done
 %files vmware-k8s-1.37
 %{_cross_defaultsdir}/vmware-k8s-1.37.toml
 %{_cross_tmpfilesdir}/storewolf-defaults-vmware-k8s-1.37.conf
+
+%files vmware-k8s-1.38
+%{_cross_defaultsdir}/vmware-k8s-1.38.toml
+%{_cross_tmpfilesdir}/storewolf-defaults-vmware-k8s-1.38.conf
