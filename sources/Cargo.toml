@@ -82,6 +82,7 @@ members = [
     "settings-migrations/v1.72.0/kubelet-dra-drivers-non-nvidia",
     "settings-migrations/v1.72.0/nvidia-k8s-device-plugin-disable-health-checks",
     "settings-migrations/v1.72.0/ntp-time-servers",
+    "settings-migrations/v1.73.0/kubernetes-default-pod-sysctls",
 
     "settings-plugins/aws-dev",
     "settings-plugins/aws-ecs-2",

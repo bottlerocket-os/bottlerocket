@@ -1241,6 +1241,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "kubernetes-default-pod-sysctls"
+version = "0.1.0"
+dependencies = [
+ "migration-helpers",
+]
+
+[[package]]
 name = "kubernetes-ecr-credential-provider-patterns"
 version = "0.1.0"
 dependencies = [
