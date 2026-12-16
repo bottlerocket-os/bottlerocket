@@ -1195,6 +1195,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "kubelet-dra-drivers-non-nvidia"
+version = "0.1.0"
+dependencies = [
+ "maplit",
+ "migration-helpers",
+ "serde_json",
+]
+
+[[package]]
 name = "kubelet-dra-drivers-nvidia-enabled"
 version = "0.1.0"
 dependencies = [
