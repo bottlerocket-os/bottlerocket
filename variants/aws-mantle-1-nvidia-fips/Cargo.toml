@@ -51,6 +51,7 @@ kernel-parameters = [
     # OS as a NUMA node, so Linux does not allocate general system memory into
     # the GPU's coherent memory on Grace-class platforms. Default is "numa".
     "nvidia.NVreg_CoherentGPUMemoryMode=driver",
+    "init_on_free=1",
 ]
 
 [lib]
