@@ -17,7 +17,7 @@ digest = "EeCPVZWYDMwtS+ao8RHK4yXor1SphLGL10eBoJI4FFs="
 
 [[kit]]
 name = "bottlerocket-core-kit"
-version = "19.0.1"
+version = "19.0.2"
 vendor = "bottlerocket"
-source = "public.ecr.aws/bottlerocket/bottlerocket-core-kit:v19.0.1"
-digest = "jRoNFUqLdAZtF/KDtxFR92nl40kf+u+NmTdwMBSJe8A="
+source = "public.ecr.aws/bottlerocket/bottlerocket-core-kit:v19.0.2"
+digest = "7zbew/jdAhuOyHlhVbs3fSDqIYVl6CLM4FgkgjFTmaM="
