@@ -12,10 +12,10 @@ vendor = "bottlerocket"
 
 [[kit]]
 name = "bottlerocket-kernel-kit"
-version = "9.9.0"
+version = "9.9.1"
 vendor = "bottlerocket"
 
 [[kit]]
 name = "bottlerocket-core-kit"
-version = "19.0.1"
+version = "19.0.2"
 vendor = "bottlerocket"

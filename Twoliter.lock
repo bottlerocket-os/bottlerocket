@@ -10,14 +10,14 @@ digest = "mFq89dWYubRpr5NW121skRzKVqikUXOEjdd2I3aPTyk="
 
 [[kit]]
 name = "bottlerocket-kernel-kit"
-version = "9.9.0"
+version = "9.9.1"
 vendor = "bottlerocket"
-source = "public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.9.0"
-digest = "J/1PQIolP0pPro4WY4wAE1v9pAsW/mjqgJEK7vvn4bU="
+source = "public.ecr.aws/bottlerocket/bottlerocket-kernel-kit:v9.9.1"
+digest = "EeCPVZWYDMwtS+ao8RHK4yXor1SphLGL10eBoJI4FFs="
 
 [[kit]]
 name = "bottlerocket-core-kit"
-version = "19.0.1"
+version = "19.0.2"
 vendor = "bottlerocket"
-source = "public.ecr.aws/bottlerocket/bottlerocket-core-kit:v19.0.1"
-digest = "jRoNFUqLdAZtF/KDtxFR92nl40kf+u+NmTdwMBSJe8A="
+source = "public.ecr.aws/bottlerocket/bottlerocket-core-kit:v19.0.2"
+digest = "7zbew/jdAhuOyHlhVbs3fSDqIYVl6CLM4FgkgjFTmaM="

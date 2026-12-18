@@ -2,7 +2,7 @@
 
 ## Security Fixes
 
-* Update kernel-6.1, kernel-6.12, and kernel-6.18 to mitigate CVE-2026-143204 and CVE-2026-143466 ([bottlerocket-kernel-kit#655], [bottlerocket-kernel-kit#656], [bottlerocket-kernel-kit#658])
+* Update kernel-6.1, kernel-6.12, and kernel-6.18 to mitigate CVE-2026-143204, CVE-2026-143466, and CVE-2026-145930 ([bottlerocket-kernel-kit#655], [bottlerocket-kernel-kit#656], [bottlerocket-kernel-kit#658], [bottlerocket-kernel-kit#674])
 
 ## Release Highlights
 
@@ -11,8 +11,8 @@
 
 ## OS Changes
 
-* Update `bottlerocket-kernel-kit` from 9.8.2 to 9.9.0 [CHANGELOG](https://github.com/bottlerocket-os/bottlerocket-kernel-kit/blob/develop/CHANGELOG.md#v990-2026-12-14) ([commits](https://github.com/bottlerocket-os/bottlerocket-kernel-kit/compare/v9.8.2...v9.9.0)) ([#5014])
-* Update `bottlerocket-core-kit` from 18.1.1 to 19.0.1 [CHANGELOG](https://github.com/bottlerocket-os/bottlerocket-core-kit/blob/develop/CHANGELOG.md#v1901-2026-12-16) ([commits](https://github.com/bottlerocket-os/bottlerocket-core-kit/compare/v18.1.1...v19.0.1)) ([#5014], [#5040])
+* Update `bottlerocket-kernel-kit` from 9.8.2 to 9.9.1 [CHANGELOG](https://github.com/bottlerocket-os/bottlerocket-kernel-kit/blob/develop/CHANGELOG.md#v991-2026-12-18) ([commits](https://github.com/bottlerocket-os/bottlerocket-kernel-kit/compare/v9.8.2...v9.9.1)) ([#5014], [#5044])
+* Update `bottlerocket-core-kit` from 18.1.1 to 19.0.2 [CHANGELOG](https://github.com/bottlerocket-os/bottlerocket-core-kit/blob/develop/CHANGELOG.md#v1902-2026-12-18) ([commits](https://github.com/bottlerocket-os/bottlerocket-core-kit/compare/v18.1.1...v19.0.2)) ([#5014], [#5040], [#5044])
 * Update `admin-container` from 0.21.8 to 0.21.9 [CHANGELOG](https://github.com/bottlerocket-os/bottlerocket-admin-container/blob/develop/CHANGELOG.md#0219) ([commits](https://github.com/bottlerocket-os/bottlerocket-admin-container/compare/v0.21.8...v0.21.9)) ([#5035])
 * Update `control-container` from 0.21.8 to 0.21.9 [CHANGELOG](https://github.com/bottlerocket-os/bottlerocket-control-container/blob/develop/CHANGELOG.md#0219) ([commits](https://github.com/bottlerocket-os/bottlerocket-control-container/compare/v0.21.8...v0.21.9)) ([#5035])
 * Update `bootstrap-container` from 0.3.8 to 0.3.9 [CHANGELOG](https://github.com/bottlerocket-os/bottlerocket-bootstrap-container/blob/develop/CHANGELOG.md#039) ([commits](https://github.com/bottlerocket-os/bottlerocket-bootstrap-container/compare/v0.3.8...v0.3.9)) ([#5035])
@@ -39,11 +39,14 @@
 [#5035]: https://github.com/bottlerocket-os/bottlerocket/pull/5035
 [#5039]: https://github.com/bottlerocket-os/bottlerocket/pull/5039
 [#5040]: https://github.com/bottlerocket-os/bottlerocket/pull/5040
+[#5044]: https://github.com/bottlerocket-os/bottlerocket/pull/5044
 [bottlerocket-core-kit#1081]: https://github.com/bottlerocket-os/bottlerocket-core-kit/pull/1081
 [bottlerocket-core-kit#1153]: https://github.com/bottlerocket-os/bottlerocket-core-kit/pull/1153
+[bottlerocket-core-kit#1190]: https://github.com/bottlerocket-os/bottlerocket-core-kit/pull/1190
 [bottlerocket-kernel-kit#655]: https://github.com/bottlerocket-os/bottlerocket-kernel-kit/pull/655
 [bottlerocket-kernel-kit#656]: https://github.com/bottlerocket-os/bottlerocket-kernel-kit/pull/656
 [bottlerocket-kernel-kit#658]: https://github.com/bottlerocket-os/bottlerocket-kernel-kit/pull/658
+[bottlerocket-kernel-kit#674]: https://github.com/bottlerocket-os/bottlerocket-kernel-kit/pull/674
 
 # v1.71.0 (2026-12-03)
 
