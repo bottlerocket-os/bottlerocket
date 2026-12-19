@@ -33,6 +33,8 @@ members = [
     "settings-defaults/aws-k8s-1.36-nvidia",
     "settings-defaults/aws-k8s-1.37",
     "settings-defaults/aws-k8s-1.37-nvidia",
+    "settings-defaults/aws-k8s-1.38",
+    "settings-defaults/aws-k8s-1.38-nvidia",
     "settings-defaults/aws-mantle-1",
     "settings-defaults/aws-mantle-1-nvidia",
     "settings-defaults/aws-mantle-next-64k-nvidia",
@@ -46,6 +48,7 @@ members = [
     "settings-defaults/vmware-k8s-1.35",
     "settings-defaults/vmware-k8s-1.36",
     "settings-defaults/vmware-k8s-1.37",
+    "settings-defaults/vmware-k8s-1.38",
 
     # (all previous migrations archived; add new ones after this line)
     "settings-migrations/v1.34.0/kubelet-device-plugins-mig-settings",
@@ -82,6 +85,7 @@ members = [
     "settings-migrations/v1.72.0/kubelet-dra-drivers-non-nvidia",
     "settings-migrations/v1.72.0/nvidia-k8s-device-plugin-disable-health-checks",
     "settings-migrations/v1.72.0/ntp-time-servers",
+    "settings-migrations/v1.73.0/kubernetes-default-pod-sysctls",
 
     "settings-plugins/aws-dev",
     "settings-plugins/aws-ecs-2",
