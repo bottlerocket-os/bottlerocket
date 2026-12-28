@@ -46,6 +46,8 @@ included-packages = [
     "nvidia-k8s-device-plugin",
     "nvidia-dra-driver-gpu",
     "dranet",
+    "kmod-6.18-nvidia-lts-gdrcopy",
+    "kmod-6.18-nvidia-pb-gdrcopy",
 ]
 kernel-parameters = [
     "console=tty0",
