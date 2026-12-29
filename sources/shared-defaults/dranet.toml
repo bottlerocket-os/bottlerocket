@@ -4,14 +4,16 @@
 # ExecStart is rendered from settings because it needs the node name from
 # settings.kubernetes.hostname-override, the bind address, and the device filter.
 [services.dranet]
-# A restart, not a try-restart: the unit is inactive while enabled is false, and
-# try-restart does nothing to an inactive unit, so turning the driver on would
-# need a reboot. The unit's negated ConditionFileNotEmpty makes the restart a
-# no-op while the marker says stop. --no-block is required because the unit is
-# ordered after kubelet.service, and a synchronous restart during the first-boot
-# settings pass deadlocks against the settings applier that kubelet waits on.
+# try-reload-or-restart acts only on a running unit, like the NVIDIA DRA driver.
+# A plain restart starts the unit, and its Wants=kubelet.service then starts
+# containerd, the kubelet and configured.target during the first-boot settings
+# pass, before bootstrap containers finish. A settings change from a bootstrap
+# container then restarts containerd and the kubelet. With this command, a
+# running driver restarts on a settings change, and turning it off stops it
+# through the unit's ConditionFileNotEmpty. Turning it on at runtime needs a
+# reboot.
 restart-commands = [
-    "/bin/systemctl restart --no-block dranet.service",
+    "/bin/systemctl try-reload-or-restart dranet.service",
 ]
 configuration-files = [
     "dranet-exec-start-conf",
