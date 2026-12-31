@@ -45,6 +45,7 @@ included-packages = [
     "nvidia-dra-driver-gpu",
     "dranet",
     "kmod-6.18-nvidia-r580-tesla",
+    "kmod-6.18-nvidia-r580-gdrcopy",
 ]
 kernel-parameters = [
     "console=tty0",

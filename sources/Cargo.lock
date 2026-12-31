@@ -1482,6 +1482,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "nvidia-k8s-device-plugin-gdrcopy-enabled"
+version = "0.1.0"
+dependencies = [
+ "migration-helpers",
+]
+
+[[package]]
 name = "object"
 version = "0.37.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
